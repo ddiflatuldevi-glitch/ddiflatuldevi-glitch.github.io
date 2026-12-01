@@ -69,6 +69,10 @@ figcaption{margin-top:22px;font-size:15px;color:var(--soft)}
 .js .viz.seen .branch i:nth-child(n+6){transition-delay:calc(var(--i)*220ms)}
 .about{max-width:1120px;margin:auto;padding:64px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .about h3{font:600 26px fraunces,serif}
+.about .tools{grid-column:1/-1}
+.tools ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:12px}
+.tools li{padding:8px 18px;border-radius:999px;border:2px solid #2b2145;background:#d8ccf5;color:#2b2145;font-weight:600;rotate:-2deg}
+.tools li:nth-child(4n+2){background:#fbd3c2;rotate:1.5deg}.tools li:nth-child(4n+3){background:#c7daf0;rotate:-1deg}.tools li:nth-child(4n){background:#cfe6d6;rotate:2deg}
 footer{background:var(--ink);color:#fff;text-align:center;padding:76px 20px}
 footer p{color:#d8ccf5;margin-top:14px;overflow-wrap:anywhere}
 footer .btn{border-color:#fff;color:#fff}
@@ -263,8 +267,9 @@ html{overflow-x:clip}
 </section>
 <section class="about">
 <div><h3>People work</h3><p>Recruitment from daily workers to managers, mass hiring, onboarding, psychological assessment and employee assistance.</p></div>
-<div><h3>HR operations</h3><p>Payroll, attendance, leave, contracts, BPJS, SOPs and policies. Google Forms, Sheets, Apps Script, Meta Ads and WhatsApp Business API.</p></div>
+<div><h3>HR operations</h3><p>Payroll, attendance, leave, contracts, BPJS, SOPs and policies.</p></div>
 <div><h3>Education</h3><p>Bachelor of Psychology, Universitas Muhammadiyah Prof. Dr. Hamka, 2018 to 2022.</p></div>
+<div class="tools"><h3>Tools I use at work</h3><ul><li>Claude</li><li>ChatGPT</li><li>Google Forms</li><li>Google Sheets</li><li>Apps Script</li><li>Meta Ads</li><li>WhatsApp Business API</li></ul></div>
 </section>
 </main>
 <footer id="contact">
